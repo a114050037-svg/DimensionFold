@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>維度褶皺：零號倉庫 | 籌資互動站</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark"></span>
+        <span>Repository Zero</span>
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#funding">籌資</a>
+        <a href="#interaction">角色互動</a>
+        <a href="#budget">預算</a>
+        <a href="#marketing">行銷</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-media">
+          <img src="assets/image-1-1.png" alt="紫色霓虹倉庫走廊，象徵零號倉庫入口" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Hard Sci-Fi / Psychological Thriller / Cosmic Horror</p>
+          <h1>維度褶皺：零號倉庫</h1>
+          <p class="subtitle">
+            當空間成為一座活體倉庫，黑市搬運工陸沉每一次從虛空取物，都在交出記憶與自我。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#funding">參與籌資</a>
+            <a class="ghost-action" href="#interaction">進入角色訊道</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="mission section-band">
+        <div class="section-kicker">Core Thesis</div>
+        <h2>如果你能從虛空中取得任何東西，代價是交出「自我」，你還剩下什麼？</h2>
+        <p>
+          2026 年。空間不再是距離，而是一座層層疊疊的活體倉庫。天才維度裁縫師陸沉發現零號倉庫並非工具，而是存在於高維度的龐大意識體。
+        </p>
+      </section>
+
+      <section id="funding" class="funding section-band">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Funding Console</div>
+            <h2>籌資進度</h2>
+          </div>
+          <div class="status-pill">院線級 VFX 優先</div>
+        </div>
+
+        <div class="funding-layout">
+          <div class="funding-panel">
+            <div class="funding-numbers">
+              <div>
+                <span>已募集</span>
+                <strong id="raisedAmount">NT$0</strong>
+              </div>
+              <div>
+                <span>目標</span>
+                <strong id="goalAmount">NT$0</strong>
+              </div>
+            </div>
+            <div class="progress-shell" aria-label="籌資進度">
+              <div class="progress-bar" id="fundingBar"></div>
+              <span class="progress-glow"></span>
+            </div>
+            <div class="progress-meta">
+              <span id="fundingPercent">0%</span>
+              <span id="backerCount">0 位支持者</span>
+            </div>
+            <div class="pledge-row">
+              <button class="pledge-option" data-pledge="1200">NT$1,200</button>
+              <button class="pledge-option" data-pledge="3600">NT$3,600</button>
+              <button class="pledge-option" data-pledge="12000">NT$12,000</button>
+            </div>
+          </div>
+
+          <div class="signal-panel">
+            <span class="panel-label">Investor Signal</span>
+            <p>
+              主要資金將投入高維空間 CGI、動態流形模擬、實景倉庫搭建與跨類型宣發，讓電影同時服務科幻觀眾、驚悚市場與影展路線。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="interaction" class="interaction section-band">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Character Text Link</div>
+            <h2>角色文本互動</h2>
+          </div>
+          <div class="status-pill">選擇訊道</div>
+        </div>
+
+        <div class="character-grid" id="characterButtons" aria-label="選擇角色"></div>
+        <div class="chat-console">
+          <div class="chat-profile">
+            <img id="characterImage" src="assets/image-4-1.png" alt="陸沉角色視覺" />
+            <div>
+              <span id="characterRole">Lu Chen</span>
+              <strong id="characterName">陸沉</strong>
+            </div>
+          </div>
+          <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+          <form class="message-form" id="messageForm">
+            <input
+              id="messageInput"
+              type="text"
+              autocomplete="off"
+              placeholder="輸入訊息，例如：你願意付出什麼？"
+              aria-label="輸入角色互動訊息"
+            />
+            <button type="submit">傳送</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="budget" class="budget section-band">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">Budget Allocation</div>
+            <h2>預算配置</h2>
+          </div>
+          <div class="status-pill">比例可修改</div>
+        </div>
+        <div class="budget-layout">
+          <div class="budget-chart" id="budgetChart" aria-label="預算圓環圖"></div>
+          <div class="budget-list" id="budgetList"></div>
+        </div>
+      </section>
+
+      <section id="marketing" class="marketing section-band">
+        <div class="marketing-visual">
+          <img src="assets/image-6-1.png" alt="高維空間分形幾何視覺" />
+        </div>
+        <div class="marketing-copy">
+          <div class="section-kicker">Marketing Ratio</div>
+          <h2>營銷與宣發比例：<span id="marketingPercent">15%</span></h2>
+          <p>
+            宣發聚焦三條路線：硬科幻社群深度內容、角色文本互動擴散、影展與院線視覺奇觀素材。網站本身即是前導行銷入口，將籌資、互動與世界觀曝光整合為單一轉換流程。
+          </p>
+          <div class="marketing-cards">
+            <div>
+              <span>01</span>
+              <strong>科幻社群</strong>
+              <p>以維度幾何、廣義相對論與空間摺疊設定吸引硬核受眾。</p>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>角色互動</strong>
+              <p>讓觀眾透過陸沉、艾琳與零號倉庫訊道提前進入敘事。</p>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>視覺奇觀</strong>
+              <p>用冷色金屬、霓虹裂縫與高維分形素材建立強記憶點。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline section-band">
+        <div class="section-kicker">Production Window</div>
+        <h2>15 個月製作週期</h2>
+        <div class="phase-grid">
+          <div><span>4M</span><strong>前期製作</strong><p>分鏡、VFX 預覽、場景搭建</p></div>
+          <div><span>3M</span><strong>主要攝影</strong><p>實拍、動態捕捉、綠幕拍攝</p></div>
+          <div><span>8M</span><strong>後期製作</strong><p>CGI 流形模擬、調色、實驗配樂</p></div>
+          <div><span>Release</span><strong>發行</strong><p>宣發、影展、上映策略</p></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
